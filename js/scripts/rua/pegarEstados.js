@@ -15,4 +15,5 @@ function pegarEstados() { // FUNÇÃO CRIADA PARA PEGAR OS ESTADOS
       selectEstado.innerHTML = estadosList // INSERE NO ELEMENTO SELECT TODOS ESTADOS
     })
 }
+pegarEstados()
 pegarEstados() 
