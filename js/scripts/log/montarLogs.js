@@ -2,6 +2,7 @@ function montarLogs(url) {
     console.log("montando logs", url)
     let params = url.split("/")
     console.log(params)
+    
 
     if (params.length == 7) {
         document.querySelector("#cep-link").click()

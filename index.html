@@ -6,21 +6,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1.0" />
   <title>Busca CEP</title>
 
-  <!-- CSS  -->
+  <!-- CSS: Links para estilização do CSS como fontes, background, cores, etc.  -->
   <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
   <link href="css/materialize.css" type="text/css" rel="stylesheet" media="screen,projection" />
   <link href="css/style.css" type="text/css" rel="stylesheet" media="screen,projection" />
 </head>
+<!-- aqui vai ficar a parte que vai aparecer na tela-->
 
 <body>
-  <nav class="light-blue lighten-1" role="navigation">
-    <div class="nav-wrapper container"><a id="logo-container" href="#" class="brand-logo">Logo</a>
+
+  <nav class="light-green lighten-1" role="navigation">
+    <div class="nav-wrapper container"><a id="logo-container" href="#" class="brand-logo"><img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9FYRFHankGx0x8pEX7aJG6QBvgYdyndPm_w&s" alt="Logo"
+          style="height: 64px;"></a>
       <ul class="right hide-on-med-and-down">
-        <li><a href="#">Navbar Link</a></li>
+        <li><a href="#">Busca  CEP</a></li>
       </ul>
 
       <ul id="nav-mobile" class="sidenav">
-        <li><a href="#">Navbar Link</a></li>
+        <li><a href="#">Busca Cep</a></li>
 
       </ul>
       <a href="#" data-target="nav-mobile" class="sidenav-trigger"><i class="material-icons">menu</i></a>
@@ -62,6 +66,8 @@
 
           <input type="number" placeholder="Digite seu CEP" name="cep" id="cep">
           <!-- <button >Buscar</button> -->
+           <!--Cria um evento no botão Buscar indo direto na função buscaCepFetch-->
+          <a onclick="buscaCepFetch()" class="waves-effect waves-light btn green"><i
           <a onclick="buscaCepFetch()" class="waves-effect waves-light btn"><i
               class="material-icons left">search</i>Buscar</a>
           <!-- <a onclick="buscaCepAjax()" class="waves-effect waves-light btn"><i
@@ -78,7 +84,8 @@
 
         </div>
 
-        <!-- tab da rua -->
+        <!-- Formulário para buscar endereço por rua -->
+        <!-- Seleção de estado e cidade -->
         <div id="tab-rua" class="col s12">
           <div class="row">
             <div class="input-field col s6">
@@ -88,12 +95,12 @@
               <select id="cidade" class="browser-default"></select>
             </div>
             <div class="input-field col s6">
-              <i class="material-icons prefix">location_on</i>
+              <i class="material-icons prefix green-text">location_on </i>
               <input id="rua" type="tel" class="validate">
               <label for="rua">Rua</label>
             </div>
             <div class="input-field col s6">
-              <a onclick="buscaRua()" class="waves-effect waves-light btn"><i
+              <a onclick="buscaRua()" class="waves-effect waves-light btn green"><i
                   class="material-icons right">search</i>Enviar</a>
             </div>
           </div>
@@ -111,6 +118,7 @@
 
       </div>
 
+      <!--  Scripts Externos -  -->
       <!--  Scripts Externos -->
       <script src="https://code.jquery.com/jquery-2.1.1.min.js"></script>
       <script src="js/materialize.js"></script>
@@ -119,6 +127,9 @@
       <script src="https://cdn.jsdelivr.net/npm/axios@1.6.7/dist/axios.min.js"></script>
 
       <!-- MEUS SCRIPTS DO CEP -->
+
+      <script src="/js/scripts/cep/buscaCepFetch.js"></script>
+
       <script src="/js/scripts/cep/buscaCepAjax.js"></script>
       <script src="/js/scripts/cep/buscaCepFetch.js"></script>
       <script src="/js/scripts/cep/buscaCepAxios.js"></script>
